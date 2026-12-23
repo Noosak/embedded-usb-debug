@@ -1,0 +1,8 @@
+{
+  "name": "embedded-usb-debug",
+  "displayName": "Embedded USB, SWD & JTAG Debug",
+  "version": "1.0.0",
+  "description": "Forward-engineering playbook for USB 2.0/TinyUSB/WinUSB/MS OS 2.0, Bulk ZLP and stall recovery, ARM ADIv5/v6 SWD and JTAG, CMSIS-DAP v2, and OpenOCD/GDB RSP.",
+  "author": "Noosak",
+  "repository": "https://github.com/Noosak/embedded-usb-debug"
+}
